@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# Generated PDFs
+reports/
+receipts/
+statements/
+
+# PDF files
+*.pdf

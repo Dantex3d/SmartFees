@@ -1,0 +1,4 @@
+# requirements.txt
+reportlab
+Pillow
+bcrypt
